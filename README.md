@@ -8,7 +8,7 @@ A 4-page interactive Power BI report that analyses **300 orders (Jan 2024 – De
 
 **Headline numbers:** 35.24M total sales | 6.24M total profit | 4,572 units sold | 300 orders | 17.72% profit margin
 
-![Executive dashboard](power1.png)
+![Executive dashboard](Executive_Dashboard.png)
 
 ---
 
@@ -191,17 +191,17 @@ My first version stored Total Sales, Total Profit, Quantity and Orders as **calc
 | Page 3 | Monthly sales and profit trend, sales and profit by category, sales by region, sales by product | `Power4.png` |
 | Page 4 | Executive dashboard: 5 KPI cards, monthly chart, category donut, region chart, product chart, salesperson chart, category and sub-category matrix, and slicers for Order Date, Region, Category, Sub-Category, Salesperson and City | `Power1.png` |
 
-### Page 1 — Product and salesperson analysis
+### Page 1 — Product and Salesperson analysis
 
-![Page 1](power3.png)
+![Page 1](Product_Salesperson_Analysis.png)
 
-### Page 2 — City and regional analysis
+### Page 2 — City and Regional analysis
 
-![Page 2](power2.png)
+![Page 2](City_Regional_Analysis.png)
 
-### Page 3 — Sales and profit trends
+### Page 3 — Sales and Profit trends
 
-![Page 3](power4.png)
+![Page 3](Monthly_Sales_Profit_Analysis.png)
 
 ## 8. Key insights
 
