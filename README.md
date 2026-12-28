@@ -245,5 +245,5 @@ powerbi-sales-profitability-analysis/
 ├── Executive Dashboard.png
 ├── City & Regional Performance Analysis.png
 ├── Product Profitability & Salesperson Performance.png
-└── Product Profitability & Salesperson Performance.png
+└── Monthly Sales, Profit & Category Trends.png
 ```
