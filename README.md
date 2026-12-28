@@ -242,8 +242,8 @@ The report includes a profit-by-discount visual to compare orders at 0%, 5% and 
 powerbi-sales-profitability-analysis/
 ├── README.md
 ├── ANALYTICS.pbix
-├── power1.png
-├── power2.png
-├── power3.png
-└── power4.png
+├── Executive Dashboard.png
+├── City & Regional Performance Analysis.png
+├── Product Profitability & Salesperson Performance.png
+└── Product Profitability & Salesperson Performance.png
 ```
