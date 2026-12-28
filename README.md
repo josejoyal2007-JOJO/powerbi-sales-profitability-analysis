@@ -191,11 +191,11 @@ My first version stored Total Sales, Total Profit, Quantity and Orders as **calc
 | Page 3 | Monthly sales and profit trend, sales and profit by category, sales by region, sales by product | `Power4.png` |
 | Page 4 | Executive dashboard: 5 KPI cards, monthly chart, category donut, region chart, product chart, salesperson chart, category and sub-category matrix, and slicers for Order Date, Region, Category, Sub-Category, Salesperson and City | `Power1.png` |
 
-### Page 1 — Product and Salesperson analysis
+### Page 1 — Product and Salesperson Analysis
 
 ![Page 1](Product_Salesperson_Analysis.png)
 
-### Page 2 — City and Regional analysis
+### Page 2 — City and Regional Analysis
 
 ![Page 2](City_Regional_Analysis.png)
 
