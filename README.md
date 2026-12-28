@@ -8,7 +8,7 @@ A 4-page interactive Power BI report that analyses **300 orders (Jan 2024 – De
 
 **Headline numbers:** 35.24M total sales | 6.24M total profit | 4,572 units sold | 300 orders | 17.72% profit margin
 
-![Executive dashboard](Power1.png)
+![Executive dashboard](power1.png)
 
 ---
 
@@ -193,7 +193,7 @@ My first version stored Total Sales, Total Profit, Quantity and Orders as **calc
 
 ### Page 1 — Product and salesperson analysis
 
-![Page 1](Power3.png)
+![Page 1](power3.png)
 
 ### Page 2 — City and regional analysis
 
@@ -201,7 +201,7 @@ My first version stored Total Sales, Total Profit, Quantity and Orders as **calc
 
 ### Page 3 — Sales and profit trends
 
-![Page 3](Power4.png)
+![Page 3](power4.png)
 
 ## 8. Key insights
 
@@ -242,8 +242,8 @@ The report includes a profit-by-discount visual to compare orders at 0%, 5% and 
 powerbi-sales-profitability-analysis/
 ├── README.md
 ├── ANALYTICS.pbix
-├── Power1.png
+├── power1.png
 ├── power2.png
-├── Power3.png
-└── Power4.png
+├── power3.png
+└── power4.png
 ```
